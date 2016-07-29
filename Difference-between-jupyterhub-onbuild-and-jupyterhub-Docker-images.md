@@ -1,0 +1,1 @@
+The only difference between the `jupyterhub/jupyterhub` and `jupyterhub/jupyterhub-onbuild` images is that the onbuild one automatically loads the `jupyterhub-config.py` file when starting the image.
